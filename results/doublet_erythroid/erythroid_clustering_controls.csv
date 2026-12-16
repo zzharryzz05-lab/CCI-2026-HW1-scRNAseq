@@ -1,0 +1,7 @@
+analysis,n_clusters,ari_to_baseline,n_original_EB_like_in_dominant_EB_cluster,n_original_EB_like_retained,percent
+Baseline labels,7,1.0,0,7267,0.0
+Remove nodes from original graph,9,0.8589423686996905,636,7267,8.751892115040594
+Rebuild graph in original Harmony space,6,0.8166386916128412,887,7267,12.205862116416679
+Refit Harmony using original PCs,7,0.732053451163122,863,7267,11.875602036603825
+"Refit PCA and Harmony using 1,999 original HVGs",6,0.5553330862183501,5170,7267,71.14352552635201
+Repeat full workflow,6,0.5578879186176672,5107,7267,70.27659281684326
